@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# ♡ Hi, I'm Naranzaya
+# Hi, I'm Naranzaya
 
-### Data Science Undergraduate @ Fudan University
+# Data Science Undergraduate @ Fudan University
 
 *Turning data into insights, one project at a time.*
 
@@ -67,15 +67,4 @@ I'm interested in combining mathematics, statistics, and programming to solve re
 
 ---
 
-<div align="center">
 
-### ✨ Thanks for visiting my profile!
-
-*Stay curious. Keep learning. Keep building.*
-
-♡ 
-
-</div>
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
