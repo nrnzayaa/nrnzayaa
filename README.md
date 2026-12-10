@@ -18,10 +18,6 @@
 
 *🌷 About Me*
 
-I'm an undergraduate student studying **Data Science and Big Data Technology at Fudan University**.
-
-I'm interested in combining mathematics, statistics, and programming to solve real-world problems.
-
 - 🎓 Data Science undergraduate at Fudan University
 - 📊 Interested in Machine Learning and Data Analytics
 - 💻 Currently learning Python and SQL
@@ -44,12 +40,6 @@ I'm interested in combining mathematics, statistics, and programming to solve re
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-FFF1B8?style=flat-square&logo=scikitlearn&logoColor=75643A)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F8C8DC?style=flat-square&logo=jupyter&logoColor=70465B)
 
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-FFF1B8?style=flat-square&logo=git&logoColor=75643A)
-![GitHub](https://img.shields.io/badge/GitHub-F8C8DC?style=flat-square&logo=github&logoColor=70465B)
-![VS Code](https://img.shields.io/badge/VS_Code-FFF1B8?style=flat-square&logo=visualstudiocode&logoColor=75643A)
-
 ---
 
  *🌼 Currently Exploring*
@@ -58,12 +48,6 @@ I'm interested in combining mathematics, statistics, and programming to solve re
 |:---|:---|
 | Machine Learning | Regression, Classification, Model Evaluation |
 | Data Science | Data Analysis, Visualization, Forecasting, Data Structures, Algorithms |
-
----
-
- *💗 Featured Projects*
-
-*Projects I'm developing and documenting along my learning journey.*
 
 ---
 
