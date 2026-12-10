@@ -2,7 +2,7 @@
 
 <div align="center">
 
-* Hi, I'm Naranzaya *
+*Hi, I'm Naranzaya*
 
  Data Science Undergraduate @ Fudan University
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 🌷 About Me
+*🌷 About Me*
 
 I'm an undergraduate student studying **Data Science and Big Data Technology at Fudan University**.
 
@@ -29,7 +29,7 @@ I'm interested in combining mathematics, statistics, and programming to solve re
 
 ---
 
-## 🎀 Tech Stack
+*🎀 Tech Stack*
 
 **Languages**
 
@@ -52,7 +52,7 @@ I'm interested in combining mathematics, statistics, and programming to solve re
 
 ---
 
-## 🌼 Currently Exploring
+ *🌼 Currently Exploring*
 
 | Area | Focus |
 |:---|:---|
@@ -61,7 +61,7 @@ I'm interested in combining mathematics, statistics, and programming to solve re
 
 ---
 
-## 💗 Featured Projects
+ *💗 Featured Projects*
 
 *Projects I'm developing and documenting along my learning journey.*
 
