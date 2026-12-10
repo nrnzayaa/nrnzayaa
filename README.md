@@ -2,7 +2,7 @@
 
 <div align="center">
 
-*Hi, I'm Naranzaya*
+### *Hi, I'm Naranzaya*
 
  Data Science Undergraduate @ Fudan University
 
@@ -16,7 +16,7 @@
 
 ---
 
-*🌷 About Me*
+*About Me*
 
 - 🎓 Data Science undergraduate at Fudan University
 - 📊 Interested in Machine Learning and Data Analytics
@@ -25,13 +25,11 @@
 
 ---
 
-*🎀 Tech Stack*
+*Tech Stack*
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-F8C8DC?style=flat-square&logo=python&logoColor=70465B)
-
-![SQL](https://img.shields.io/badge/SQL-F8C8DC?style=flat-square&logo=mysql&logoColor=70465B)
+![Python](https://img.shields.io/badge/Python-F8C8DC?style=flat-square&logo=python&logoColor=70465B) ![SQL](https://img.shields.io/badge/SQL-F8C8DC?style=flat-square&logo=mysql&logoColor=70465B)
 
 **Data Science & Machine Learning**
 
@@ -42,7 +40,7 @@
 
 ---
 
- *🌼 Currently Exploring*
+ *Currently Exploring*
 
 | Area | Focus |
 |:---|:---|
