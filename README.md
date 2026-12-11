@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### *Hi, I'm Naranzaya*
+## *Hi, I'm Naranzaya*
 
  Data Science Undergraduate @ Fudan University
 
